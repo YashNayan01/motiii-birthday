@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050817">
+<title>Motiii's Little Universe ✦</title>
+<style>
+:root{--bg:#050817;--panel:#0c1530;--blue:#9db7ff;--pale:#e5ebff;--muted:#aab7d8;--line:#26365d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#1b2b59 0,#090f25 38%,var(--bg) 75%);color:var(--pale);font-family:Georgia,serif;overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.8}
+main,header,footer{position:relative;z-index:1}.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:35px 20px;position:relative}
+.eyebrow{letter-spacing:.25em;text-transform:uppercase;color:var(--blue);font:11px Arial,sans-serif}
+h1{font-size:clamp(38px,9vw,76px);line-height:1.05;margin:20px 0 12px;text-shadow:0 0 28px #809fff55}
+h2{font-size:clamp(27px,5vw,42px);margin:0 0 12px}h3{margin:0 0 8px;color:#dce6ff}
+p{line-height:1.75;color:var(--muted);font-size:16px}.hero p{max-width:600px}.script{color:#c6d5ff;font-style:italic;font-size:18px}
+.btn{display:inline-block;border:1px solid #8099d7;border-radius:999px;padding:13px 22px;color:#edf2ff;background:#17264b;text-decoration:none;font:13px Arial,sans-serif;letter-spacing:.06em;cursor:pointer;transition:.2s}
+.btn:hover{background:#263c70;transform:translateY(-2px)}.moon{font-size:34px;filter:drop-shadow(0 0 18px #9bbaff);margin-bottom:8px}
+nav{position:sticky;top:0;z-index:5;background:#050817df;backdrop-filter:blur(12px);border-block:1px solid #26365d;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px}
+nav a{color:#c8d6ff;text-decoration:none;font:12px Arial,sans-serif;padding:7px 10px;border-radius:20px}nav a:hover{background:#17264b}
+section{max-width:1000px;margin:auto;padding:76px 22px;scroll-margin-top:70px}.intro{text-align:center;max-width:680px;margin:0 auto 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.card{background:linear-gradient(145deg,#101b38dd,#080f22ee);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 35px #0003}
+.photo{width:100%;height:340px;object-fit:cover;border-radius:12px;border:1px solid #536b9e;display:block}.caption{text-align:center;margin:12px 0 0;color:#dce6ff}
+.reveal{width:100%;min-height:110px;text-align:left;background:#101b38;border:1px solid var(--line);border-radius:14px;padding:16px;color:#e5ebff;cursor:pointer;font:15px Georgia,serif}.reveal small{display:block;color:#91a9e7;margin-bottom:8px;font:11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.output{display:none;margin-top:12px;padding:14px;border-left:2px solid #8ba9ff;color:#d6e0ff;line-height:1.7}
+.letter{background:#0e1833;border:1px solid var(--line);border-radius:14px;padding:18px;margin:12px 0}.letter summary{cursor:pointer;color:#dce6ff}.letter p{margin-bottom:0}
+.stars-list{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.star{background:#101b38;border:1px solid #344979;color:#dce6ff;border-radius:999px;padding:10px 14px;font-size:13px}
+.bigletter{font-size:17px;max-width:720px;margin:auto;white-space:pre-line}.center{text-align:center}.footer{text-align:center;padding:35px;color:#8293bf;border-top:1px solid var(--line);font:12px Arial,sans-serif}
+@media(max-width:520px){.photo{height:280px}section{padding:58px 17px}nav{gap:2px}nav a{padding:7px 8px}}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+<header class="hero" id="home">
+ <div class="moon">✦</div><div class="eyebrow">01 January 2027 · A little world made with love</div>
+ <h1>HAPPY BIRTHDAY<br><span style="color:#b9caff">MOTIIII 🎀</span></h1>
+ <p class="script">Somewhere in this universe, you're my favourite star.</p>
+ <p>A little place made of our memories, silly conversations, dreams and a whole lot of love.</p>
+ <a class="btn" href="#memories">ENTER YOUR UNIVERSE ✨</a>
+</header>
+<nav>
+ <a href="#memories">Our Memories</a><a href="#reasons">100 Reasons</a><a href="#letters">Open When</a><a href="#dream">Our Dream</a><a href="#galaxy">Our Galaxy</a><a href="#last">Last Letter</a>
+</nav>
+<main>
+<section id="memories">
+ <div class="intro"><div class="eyebrow">Chapter 01</div><h2>Two Stars, One Universe ✦</h2><p>Different places, one little story. These are two of my favourite people.</p></div>
+ <div class="grid">
+  <div class="card"><img class="photo" src="photos/jaanu.jpg" alt="Your uploaded portrait"><p class="caption">My Jaanu 🤭<br><small>My favourite boy.</small></p></div>
+  <div class="card"><img class="photo" src="photos/motiii.jpg" alt="Motiii's uploaded portrait"><p class="caption">My Motiii 🎀<br><small>The prettiest star in my universe.</small></p></div>
+ </div>
+ <p class="center script">"My favourite people. My favourite story."</p>
+</section>
+<section id="reasons">
+ <div class="intro"><div class="eyebrow">Chapter 02</div><h2>A Few Reasons I Adore You ❤️</h2><p>Tap a star to reveal a little reason. Add your own memories to make the collection truly yours.</p></div>
+ <div class="grid" id="reasonGrid"></div>
+</section>
+<section id="letters">
+ <div class="intro"><div class="eyebrow">Chapter 03</div><h2>Open When... 💌</h2><p>Little notes for the days when you need an extra reminder that you matter.</p></div>
+ <details class="letter"><summary>Open when you miss me</summary><p>Kaash abhi main aapke paas hota, aapki baatein sun raha hota. Jab tak mil nahi paate, yaad rakhna: aapko miss karne wala ek insaan yahan bhi hai. ❤️</p></details>
+ <details class="letter"><summary>Open when you feel sad</summary><p>Har din perfect hona zaroori nahi. Aapko har waqt strong banne ki zaroorat nahi. Jab mann ho, apni feelings share kar lena. Aapki feelings important hain.</p></details>
+ <details class="letter"><summary>Open when you're angry with me</summary><p>Pehle aapki baat sununga, phir samajhne ki koshish karunga. Disagreement ka matlab respect kam hona nahi. Jab aap ready ho, hum pyaar se baat karenge. 🎀</p></details>
+ <details class="letter"><summary>Open when you cannot sleep</summary><p>Imagine kijiye hum kisi peaceful mountain view ke saamne baithe hain, thandi hawa chal rahi hai aur hum bina jaldi kiye baatein kar rahe hain. Goodnight, meri favourite dreamer. ❤️</p></details>
+ <details class="letter"><summary>Open when you need a reminder</summary><p>Aap precious ho. Aapke dreams, aapki khushi aur aapki individuality matter karti hai. Main perfect nahi hoon, lekin respect, honesty aur care ke saath better banne ki koshish karunga.</p></details>
+</section>
+<section id="dream">
+ <div class="intro"><div class="eyebrow">Chapter 04</div><h2>Ek Sapna, Jisme Sirf Hum The 🎬</h2><p>A dream of mountain air, a quiet meadow, a little hotel, and a morning at Kedarnath.</p></div>
+ <div class="card"><p class="bigletter">Kabhi-kabhi kuch sapne itne khoobsurat hote hain ki aankhein khulne ke baad bhi unmein rehne ka mann karta hai.
+
+Maine bhi ek aisa hi sapna dekha tha... jahan hum dono pahadon mein the. Raaste mushkil the, lekin hum ek doosre ka saath de rahe the.
+
+Phir ek shaant si choti, khoobsurat nazare, saath mein khana, aur agli subah Kedarnath ke darshan.
+
+Mujhe nahi pata zindagi humein kitne raaste dikhayegi. Lekin main chahta hoon ki hum dono ek doosre ke sapno ko support karein aur aise hazaaron pal banayein.
+
+Ye sirf ek sapna nahi, un yaadon ka trailer hai jinhe hum kabhi apni zindagi mein banana chahenge. ❤️</p><p class="center"><em>Add your finished birthday film here when it's ready.</em></p></div>
+</section>
+<section id="galaxy">
+ <div class="intro"><div class="eyebrow">Chapter 05</div><h2>Our Forever Sky 🌌</h2><p>Every little star has a name. Tap one.</p></div>
+ <div class="stars-list" id="starList"></div><div class="card output" id="starOutput" style="display:none;text-align:center"></div>
+</section>
+<section id="last">
+ <div class="intro"><div class="eyebrow">Final Chapter</div><h2>One Last Letter ❤️</h2></div>
+ <div class="card bigletter">Happy Birthday, meri Motiii!
+
+Kabhi-kabhi main sochta hoon ki kitni khoobsurat baat hai ki itni badi duniya mein mujhe aap jaisa insaan mila.
+
+Aapke saath main apna asli version ban paata hoon. Mere andar ka chhota sa bachcha aapke saamne bina jhijhak bahar aa jaata hai.
+
+Mujhe aapki chhoti-chhoti baatein pasand hain — aapka bolne ka tareeka, aapki smile, aapki nautanki aur woh cute sa "aaa jiii". 😭
+
+Main future exactly kaisa hoga nahi jaanta, lekin chahta hoon ki hum ek doosre ki respect karein, sapno ko support karein aur har mushkil waqt mein samajhne ki koshish karein.
+
+Aap hamesha apni smile ke saath jeeyein, apne dreams poore karein aur khud par proud feel karein.
+
+Thank you meri life mein aane ke liye.
+
+<strong>Happy Birthday, meri Motiiii. ❤️</strong>
+
+<div class="center script">— Aapka Jaanu 🤭</div></div>
+</section>
+</main>
+<footer class="footer">Made with care, memories & a sky full of stars ✦<br>Motiii's Little Universe · 01.01.2027</footer>
+<script>
+const reasons=[
+["Your smile","It makes ordinary days feel special."],["Your understanding","You try to understand, even when things are difficult."],["My silly side","I can be my completely childish self around you."],["Your 'aaa jiii'","That little way of speaking is unforgettable."],["Our conversations","Even random talks become memories."],["Your kindness","The little ways you care matter."],["Our matching thoughts","Sometimes we say the same thing at the same time."],["Your dreams","I want to cheer for the things that matter to you."],["Your honesty","I value being real with each other."],["Simply you","You don't need to be anyone else to be special."]
+];
+const rg=document.getElementById('reasonGrid');
+reasons.forEach((r,i)=>{const b=document.createElement('button');b.className='reveal';b.innerHTML='<small>✦ Reason '+(i+1)+'</small>'+r[0]+' <span style="float:right">＋</span>';const o=document.createElement('div');o.className='output';o.textContent=r[1];b.onclick=()=>{o.style.display=o.style.display==='block'?'none':'block'};const wrap=document.createElement('div');wrap.append(b,o);rg.append(wrap)});
+const stars=[["Nannu's Smile","A little light that brightens an ordinary day."],["Aaa Jiii Star","A tiny phrase that feels like home."],["Our First Memory","The beginning of a story worth cherishing."],["The Mountain Dream","A beautiful adventure we hope to experience."],["Our Little Forever","A wish to keep choosing kindness and care."]];
+const sl=document.getElementById('starList'),so=document.getElementById('starOutput');
+stars.forEach(s=>{const b=document.createElement('button');b.className='star';b.textContent='✦ '+s[0];b.onclick=()=>{so.style.display='block';so.innerHTML='<h3>'+s[0]+'</h3><p>'+s[1]+'</p>'};sl.append(b)});
+const c=document.getElementById('stars'),ctx=c.getContext('2d');let pts=[];
+function resize(){c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);pts=Array.from({length:Math.min(180,Math.floor(innerWidth/4))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.4+.25,a:Math.random()*.7+.2,p:Math.random()*6.28}))}
+function draw(t){ctx.clearRect(0,0,innerWidth,innerHeight);pts.forEach(s=>{ctx.globalAlpha=s.a+Math.sin(t/1000+s.p)*.18;ctx.fillStyle='#dce7ff';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fill()});requestAnimationFrame(draw)}
+addEventListener('resize',resize);resize();requestAnimationFrame(draw);
+</script>
+</body></html>
