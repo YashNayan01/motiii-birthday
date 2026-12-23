@@ -114,4 +114,4 @@ function resize(){c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devic
 function draw(t){ctx.clearRect(0,0,innerWidth,innerHeight);pts.forEach(s=>{ctx.globalAlpha=s.a+Math.sin(t/1000+s.p)*.18;ctx.fillStyle='#dce7ff';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fill()});requestAnimationFrame(draw)}
 addEventListener('resize',resize);resize();requestAnimationFrame(draw);
 </script>
-</body></html>
+</body></html> 
