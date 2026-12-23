@@ -114,4 +114,26 @@ function resize(){c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devic
 function draw(t){ctx.clearRect(0,0,innerWidth,innerHeight);pts.forEach(s=>{ctx.globalAlpha=s.a+Math.sin(t/1000+s.p)*.18;ctx.fillStyle='#dce7ff';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fill()});requestAnimationFrame(draw)}
 addEventListener('resize',resize);resize();requestAnimationFrame(draw);
 </script>
+ 
+<section id="secret-letter" style="text-align:center;padding:55px 20px;color:#fff;background:linear-gradient(135deg,#080d20,#17264a);border-radius:20px;margin:35px 0;">
+  <div style="font-size:45px;">💌</div>
+  <h2 style="color:#e5c9ff;">A Little Letter For You</h2>
+  <p style="color:#c9d5f5;">Open when you miss me, Motiii 🎀</p>
+  <button onclick="document.getElementById('my-letter').style.display='block';this.style.display='none';"
+  style="background:#b69aff;color:#101329;border:0;border-radius:30px;padding:14px 25px;font-size:16px;font-weight:bold;">
+    Open my letter 💗
+  </button>
+  <div id="my-letter" style="display:none;text-align:left;margin:25px auto 0;max-width:550px;line-height:1.9;color:#f5eaff;">
+    <h3 style="text-align:center;">For my Motiii 🥺</h3>
+    <p>Hellowww meri Motiii! 🥺💗</p>
+    <p>Kabhi-kabhi sochta hoon ki tum meri life mein aayi kaise aur itni special kab ban gayi. Tumhare saath mera andar ka chhota sa bachha bahar aa jaata hai. Main bina kisi hesitation ke childish ban sakta hoon aur khul kar hass sakta hoon. 😭🤌🏻</p>
+    <p>Tumhari woh "aaa jiii" wali baatein, tumhara mujhe pamper karna aur humara ek saath same baat bol dena… ye chhoti-chhoti cheezein mere liye bahut precious hain. 🎀</p>
+    <p>Kabhi khud ko akela mat samajhna. Tumhari khushiyon mein bhi aur difficult days mein bhi main tumhari baat sunna chahta hoon. Tum jaisi ho, bilkul waisi hi mere liye special ho. 🥹</p>
+    <p>Ek din hum apne saare chhote-chhote dreams poore karenge. Mandir jayenge, pahadon par ghoomenge, ice cream khayenge aur tumhari woh cute si smile dekhenge. 🤭</p>
+    <p>Itna padhkar zyada emotional mat hona, warna mujhe phir tumhe manana padega. 😭😂</p>
+    <p><strong>I love you, meri Motiii. Thank you for being a beautiful part of my life. 💗</strong></p>
+    <p style="text-align:right;">— Tumhara Jaanu 🤍</p>
+  </div>
+</section>
+
 </body></html> 
