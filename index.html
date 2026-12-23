@@ -160,7 +160,7 @@ addEventListener('resize',resize);resize();requestAnimationFrame(draw);
 
 <script>
 (function () {
-  const symbols = ["💗", "💕", "✨", "⭐", "🌟"];
+  const symbols = ["💗", "✨", "⭐", "🌟"];
 
   function createMagic() {
     const item = document.createElement("span");
@@ -178,6 +178,154 @@ addEventListener('resize',resize);resize();requestAnimationFrame(draw);
   setInterval(createMagic, 700);
 })();
 </script>
+
+<style>
+#motiii-gift {
+  background: radial-gradient(circle at top,#273765,#10162e 55%,#080d20);
+  color:#fff;
+  text-align:center;
+  padding:45px 18px;
+  margin:35px 0;
+  border:1px solid #778ac4;
+  border-radius:25px;
+  overflow:hidden;
+  position:relative;
+}
+#motiii-gift h2 {
+  color:#f1d5ff;
+  font-size:27px;
+}
+#motiii-gift p {
+  line-height:1.9;
+  color:#e1e5ff;
+}
+#motiii-gift .gift {
+  font-size:100px;
+  display:block;
+  margin:22px auto;
+  cursor:pointer;
+  background:none;
+  border:0;
+  transition:transform .5s;
+  animation:giftGlow 2s infinite alternate;
+}
+@keyframes giftGlow {
+  from {filter:drop-shadow(0 0 8px #a88cff);}
+  to {filter:drop-shadow(0 0 28px #f1baff);}
+}
+#motiii-gift .gift:hover {transform:scale(1.12) rotate(5deg);}
+#motiii-gift .gift-btn {
+  background:linear-gradient(120deg,#c4a0ff,#f4b9e8);
+  color:#15142b;
+  border:0;
+  padding:14px 25px;
+  border-radius:30px;
+  font-weight:bold;
+  font-size:16px;
+  cursor:pointer;
+  margin:12px;
+}
+#motiii-gift .surprise {
+  display:none;
+  animation:reveal .9s ease;
+}
+@keyframes reveal {
+  from {opacity:0;transform:translateY(25px);}
+  to {opacity:1;transform:translateY(0);}
+}
+#motiii-gift .memory-card {
+  background:#ffffff12;
+  border:1px solid #9b9acb;
+  padding:19px;
+  border-radius:17px;
+  margin:17px auto;
+  max-width:490px;
+}
+#motiii-gift .heart {
+  font-size:27px;
+  animation:heartBeat 1.2s infinite;
+}
+@keyframes heartBeat {
+  50% {transform:scale(1.25);}
+}
+#motiii-gift .final-letter {
+  background:#171d3c;
+  padding:22px;
+  border-radius:18px;
+  border:1px solid #d5b4ff;
+  text-align:left;
+}
+</style>
+
+<section id="motiii-gift">
+  <div style="font-size:30px;">✨ 🌙 ✨</div>
+  <p style="letter-spacing:3px;font-size:11px;">A SPECIAL SURPRISE</p>
+  <h2>A Gift From Your Jaanu 💗</h2>
+  <p>Something magical has been waiting just for you, Motiii...</p>
+
+  <button class="gift" id="big-gift"
+    onclick="
+      this.style.transform='scale(1.5) rotate(15deg)';
+      setTimeout(()=>{
+        document.getElementById('gift-start').style.display='none';
+        document.getElementById('gift-one').style.display='block';
+      },500);
+    ">🎁</button>
+
+  <div id="gift-start">
+    <p>Made with love, just for you 🎀</p>
+    <button class="gift-btn" onclick="document.getElementById('big-gift').click()">
+      OPEN YOUR GIFT 💌
+    </button>
+  </div>
+
+  <div id="gift-one" class="surprise">
+    <div class="heart">💗</div>
+    <h2>Surpriseeeee Motiii!</h2>
+    <p>Hehehe! Finally tumne apna gift open kar hi liya! 😭</p>
+    <div class="memory-card">
+      <h3>🌷 One little truth</h3>
+      <p>Is duniya mein bahut saari beautiful cheezein hain, lekin tumhare saath bitaye hue chhote-chhote moments meri favourite memories hain.</p>
+    </div>
+    <button class="gift-btn" onclick="
+      document.getElementById('gift-one').style.display='none';
+      document.getElementById('gift-two').style.display='block';
+    ">NEXT SURPRISE ✨</button>
+  </div>
+
+  <div id="gift-two" class="surprise">
+    <div style="font-size:55px;">🌌</div>
+    <h2>Our Little Universe</h2>
+    <p>Imagine ek aisi duniya jahan sirf humari silly baatein, endless laughter aur beautiful dreams hon. 🥹</p>
+    <div class="memory-card">
+      <h3>🏔️ Our little dreams</h3>
+      <p>Saath mein pahadon ko explore karna...</p>
+      <p>Mandir mein saath dua maangna...</p>
+      <p>Ek doosre ko ice cream khilana...</p>
+      <p>Aur har normal day ko special banana. 🤍</p>
+    </div>
+    <button class="gift-btn" onclick="
+      document.getElementById('gift-two').style.display='none';
+      document.getElementById('gift-three').style.display='block';
+    ">ONE LAST THING 💗</button>
+  </div>
+
+  <div id="gift-three" class="surprise">
+    <div style="font-size:55px;">💌</div>
+    <h2>A Note From Your Jaanu</h2>
+    <div class="final-letter">
+      <p>Hellowww meri Motiii! 🥺🎀</p>
+      <p>Tumhe shayad idea bhi nahi hai ki tumhari presence meri life mein kitni happiness lekar aati hai.</p>
+      <p>Tumhare saath main bina kisi hesitation ke apna childish side dikha sakta hoon. Tumhare saamne silly banna, chhoti-chhoti baaton par hasna aur kabhi-kabhi bilkul bachha ban jaana... mujhe bahut pasand hai. 😭</p>
+      <p>Main chahta hoon ki tum apne dreams poore karo, khul kar hanso aur hamesha apni khushi ko importance do.</p>
+      <p>Humari story mein abhi bahut saare beautiful chapters baaki hain. Aur main unhe tumhare saath jeene ke liye excited hoon. 🥹</p>
+      <p><strong>Happy Birthday in advance, meri favourite human. I love you, Motiii! 💗</strong></p>
+      <p style="text-align:right;">Forever your Jaanu 🤍</p>
+    </div>
+    <div style="font-size:35px;margin-top:20px;">💗 🎀 ✨</div>
+    <h3 style="color:#f2d5ff;">You are my favourite little universe.</h3>
+  </div>
+</section>
 
 </body>
 </html> 
